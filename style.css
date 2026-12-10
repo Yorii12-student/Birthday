@@ -1,0 +1,235 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(
+        135deg,
+        #f5eaff,
+        #e5d1ff,
+        #d6b8fa,
+        #f0e4ff
+    );
+    font-family: 'Poppins', sans-serif;
+    color: #68438b;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px 12px;
+    overflow-x: hidden;
+}
+
+.container {
+    width: 100%;
+    max-width: 430px;
+    padding: 30px 22px;
+    background: rgba(255,255,255,0.78);
+    border: 1px solid #ffffff;
+    border-radius: 30px;
+    text-align: center;
+    box-shadow: 0 15px 45px #8f5bc633;
+    position: relative;
+    z-index: 2;
+}
+
+.top-icon {
+    font-size: 38px;
+    animation: flutter 2s infinite ease-in-out;
+}
+
+h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 35px;
+    color: #8954c2;
+    margin: 10px 0;
+}
+
+.subtitle {
+    font-size: 12px;
+    color: #9674b1;
+}
+
+.cake {
+    font-size: 75px;
+    margin: 20px 0;
+    animation: bounce 2s infinite;
+}
+
+.tap-text {
+    font-size: 13px;
+    margin-bottom: 12px;
+}
+
+.envelope {
+    font-size: 85px;
+    cursor: pointer;
+    transition: 0.4s;
+}
+
+.envelope:hover {
+    transform: scale(1.15) rotate(-8deg);
+}
+
+button {
+    background: linear-gradient(135deg, #bd8bea, #8d5ac2);
+    color: white;
+    border: none;
+    padding: 13px 25px;
+    border-radius: 30px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 13px;
+    cursor: pointer;
+    margin-top: 15px;
+    box-shadow: 0 5px 15px #9661c655;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px #9661c677;
+}
+
+.letter {
+    display: none;
+    margin-top: 25px;
+    padding: 20px 16px;
+    background: #fbf7ff;
+    border: 2px dashed #c5a1e9;
+    border-radius: 20px;
+}
+
+.letter.show {
+    display: block;
+    animation: appear 0.9s ease;
+}
+
+.letter h2 {
+    font-family: 'Playfair Display', serif;
+    color: #9862c9;
+    font-size: 24px;
+    margin: 15px 0;
+}
+
+.letter p {
+    font-size: 13px;
+    line-height: 1.9;
+    text-align: left;
+}
+
+.decoration {
+    color: #b78ae1;
+}
+
+.photo-section {
+    margin-top: 25px;
+    padding: 15px;
+    background: #f2e8ff;
+    border-radius: 18px;
+}
+
+.photo-section h3 {
+    font-size: 16px;
+    margin-bottom: 12px;
+    color: #8954c2;
+}
+
+.photo-section img {
+    width: 100%;
+    max-height: 240px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.photo-section p {
+    text-align: center;
+    margin-top: 10px;
+    font-size: 11px;
+}
+
+.final-wish {
+    font-size: 20px !important;
+    margin-top: 25px !important;
+}
+
+.bottom-decoration {
+    font-size: 25px;
+    margin-top: 15px;
+}
+
+.footer {
+    font-size: 11px;
+    color: #a184ba;
+    margin-top: 25px;
+}
+
+.heart {
+    position: fixed;
+    bottom: -40px;
+    pointer-events: none;
+    z-index: 1;
+    animation: floatUp linear forwards;
+}
+
+.sparkle {
+    position: fixed;
+    pointer-events: none;
+    z-index: 1;
+    animation: sparkle 2s ease-out forwards;
+}
+
+@keyframes floatUp {
+    to {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+@keyframes sparkle {
+    from {
+        transform: scale(0);
+        opacity: 1;
+    }
+    to {
+        transform: scale(1.5);
+        opacity: 0;
+    }
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes bounce {
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+@keyframes flutter {
+    50% {
+        transform: translateY(-8px) rotate(8deg);
+    }
+}
+
+@media (max-width: 380px) {
+    h1 {
+        font-size: 29px;
+    }
+
+    .container {
+        padding: 25px 15px;
+    }
+}
